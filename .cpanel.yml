@@ -1,0 +1,7 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/cp index.html robots.txt sitemap.xml .htaccess favicon.ico favicon-32.png apple-touch-icon.png hero.mp4 $DEPLOYPATH
+    - /bin/mkdir -p ${DEPLOYPATH}img
+    - /bin/cp -R img/. ${DEPLOYPATH}img/
